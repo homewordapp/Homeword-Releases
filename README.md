@@ -16,22 +16,21 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.25.0
+## What's new in 0.26.0
 
-- **Ask all your transcriptions at once**: **Ask all…** next to the search box. Ask something like "what did we decide with the supplier?" and the answer says which recording talks about it and at what minute. Use names and topics said in the recordings: it reads the parts that contain them, on your PC.
-- **Videos with subtitles in the picture**: **Video with subtitles…** on a transcribed video makes a copy (MP4) with the subtitles drawn in, in the original language or a translation. Three styles: classic at the bottom, large in the middle for Reels and Shorts, or on a dark band. The original video doesn't change.
-- **Copy to your notes**: choose a notes folder (your Obsidian vault, a OneDrive folder…) and every transcription lands there as a Markdown note, with the summary and who speaks, kept up to date. A note you changed yourself is never overwritten.
-- **Summary language**: write summaries in the language you want, even one different from the recording's (Settings, or **▾** next to the summary).
-- **A more precise translation**, optional (Settings → Translation model): fewer mistakes on work and technical words. About 1.3 GB to download the first time.
-- **Clear requirements**: the installer shows the terms of use and checks the PC, and summaries and questions warn you first on a PC with less than 8 GB of memory.
-- Fixes: **Choose files** opens in the folder you last used; the answers in **Ask…** are readable in every theme; settings made in a newer version of Homeword are no longer lost.
+- **Share**: **Share** on a finished transcription sends the text or the summary to WhatsApp, Telegram or an email. The app opens with the text ready and you pick the chat or the address; if the app isn't on your PC, Homeword asks before opening its web page instead.
+- **Send the files**: **Share → Send the files** opens Windows' own Share window with the Word document, the PDF, the subtitles or all of them, for WhatsApp, Outlook, Teams, Nearby sharing or any app that takes files. The video with subtitles can be shared the same way.
+- **Copy for ChatGPT or another assistant**: copies the transcript after a ready-made request for a summary, to paste into the assistant you use. Homeword's own **Summary** stays on your PC; this is the quick way when the recording isn't confidential.
+- **No surprise downloads**: the first summary or question tells you what it needs (a model that works on your PC, about 3 GB, once) before downloading anything.
+- **Text and subtitles by default** for new users, and a clearer **Save to** choice in Settings (next to the originals, or a folder).
+- Fix: the progress bar of **Video with subtitles…** no longer has a percentage drawn across it.
 
-## What was new in 0.24.0
+## What was new in 0.25.0
 
-- **Search all your transcriptions** for a word or a name, with the minute and who is speaking.
-- **Ask a question about a recording**: the answer points to the minute.
-- **Watched folder**: files you put in it are transcribed by themselves.
-- **More ways to sum up**: key points, a recap email, your own instructions, and a more accurate summary model for PCs with at least 16 GB of memory.
+- **Ask all your transcriptions at once**, with the recording and the minute in the answer.
+- **Videos with subtitles in the picture**, ready for Reels and Shorts.
+- **Copy to your notes**: every transcription as a Markdown note in your Obsidian vault or OneDrive folder.
+- **Summary language** of your choice, and **a more precise translation** model, optional.
 
 ---
 
@@ -46,7 +45,8 @@ It runs on Windows, with no account and no subscription. Your files are never up
 - **Correct the result**: fix words, change who is speaking, join or split phrases and listen to each one; saving updates every file.
 - **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file.
 - **Translate** the result into one or more languages (42 available), also on your PC; even later, from the results screen. A more precise translation model is available in Settings.
-- **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy summary** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too.
+- **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy summary** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too. The first time, Homeword asks before downloading the summary model (about 3 GB).
+- **Share** the text, the summary or the files: WhatsApp, Telegram, email, or Windows' Share window for Outlook, Teams and Nearby sharing. Or copy the transcript for ChatGPT or another assistant, with a ready-made request.
 - **Ask questions** about a recording, or about all of them at once, and get short answers with the recording and the minute where it was said, on your PC.
 - **Search** every transcription you made for a word or a name.
 - **Watch a folder**: drop audio or video files in it and they are transcribed by themselves.
@@ -91,10 +91,10 @@ If you have a suitable NVIDIA card, Homeword notices and uses it on its own: the
 ## How to use it
 
 1. **Drag** one or more files into the window (or click **Choose files**).
-2. Choose **what you need**: subtitles, text or both.
+2. Choose **what you need**: subtitles, text or both (both is already selected the first time).
 3. If you like, pick languages under **Also translate to**.
 4. Click **Transcribe**. You'll see the progress, the time left and the last sentence understood.
-5. When it's done, your files are in the folder you chose, with the **Open**, **Copy text** and **Show in folder** buttons.
+5. When it's done, your files are in the folder you chose, with the **Open**, **Copy text**, **Share** and **Show in folder** buttons.
 6. Later, find the job again under **Recent** on the start screen.
 
 **Which model should I pick?** The model is the "brain" that listens to the audio: bigger ones are more accurate but slower. The app shows you the one **recommended for your PC**. In short:
@@ -123,7 +123,7 @@ If the app is open while you are in a call (Teams, Zoom, Webex, WhatsApp, or a c
 
 ## Privacy
 
-*Privacy policy of Homeword (called MediaScribe until version 0.22), the app published on this page and in the Microsoft Store. Last updated: 25 November 2026.*
+*Privacy policy of Homeword (called MediaScribe until version 0.22), the app published on this page and in the Microsoft Store. Last updated: 1 December 2026.*
 
 **In short: Homeword collects no personal data.** There is no account, no advertising, no analytics and no tracking. Your recordings, files, transcripts, translations and summaries stay on your PC: they are never sent to us or to anyone else.
 
@@ -139,6 +139,10 @@ If the app is open while you are in a call (Teams, Zoom, Webex, WhatsApp, or a c
 - Only if you choose **Google Translate** in the settings (it's off by default): the text to translate is sent to Google, under Google's privacy policy.
 
 These requests carry none of your files or texts (except the text sent to Google, if you choose it). Like any download, the services involved see your IP address.
+
+**When you share**
+
+Homeword sends nothing by itself. When you use **Share**, the text or the files go to the app or web page you pick (WhatsApp, Telegram, your email, Windows' Share window…), under that service's privacy policy. **Copy for ChatGPT or another assistant** only puts the text on your clipboard: it leaves your PC when you paste it into an assistant, under that assistant's policy. For confidential recordings use Homeword's own Summary, which stays on your PC.
 
 **Microphone and recording**
 
