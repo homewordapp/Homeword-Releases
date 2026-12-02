@@ -16,21 +16,25 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.26.0
+## What's new in 0.27.0
 
-- **Share**: **Share** on a finished transcription sends the text or the summary to WhatsApp, Telegram or an email. The app opens with the text ready and you pick the chat or the address; if the app isn't on your PC, Homeword asks before opening its web page instead.
-- **Send the files**: **Share → Send the files** opens Windows' own Share window with the Word document, the PDF, the subtitles or all of them, for WhatsApp, Outlook, Teams, Nearby sharing or any app that takes files. The video with subtitles can be shared the same way.
-- **Copy for ChatGPT or another assistant**: copies the transcript after a ready-made request for a summary, to paste into the assistant you use. Homeword's own **Summary** stays on your PC; this is the quick way when the recording isn't confidential.
-- **No surprise downloads**: the first summary or question tells you what it needs (a model that works on your PC, about 3 GB, once) before downloading anything.
-- **Text and subtitles by default** for new users, and a clearer **Save to** choice in Settings (next to the originals, or a folder).
-- Fix: the progress bar of **Video with subtitles…** no longer has a percentage drawn across it.
+A new look for the whole app, made to be simpler.
 
-## What was new in 0.25.0
+- **Your transcription on the page**: the whole text, with who says what in colour and the minute. Click a minute and the recording plays from there; a bar at the bottom plays, pauses and moves through it.
+- **Correct as you read**: double-click a phrase to fix it or change who says it. **Find** (Ctrl+F) and **Replace all** change a word in every file, with Undo.
+- **Summary and Questions are tabs** of the same page: the summary is written while you keep reading and listening, and questions offer ready-made ones to tap.
+- **A library on the left**: all your transcriptions by day, with search, **New transcription** and **Record**. On a small window it folds into a row of icons.
+- **One question to start**: text, subtitles or both. Everything else is under **Change**, with **Fast**, **Balanced** and **Best** quality instead of six model names.
+- **Keep working while it transcribes**: watch the text arrive, or open other transcriptions; files added meanwhile wait their turn.
+- **Drop files anywhere** on the window, and **Settings in five sections**.
+- **Fewer buttons**: Copy, Share, Export, and **⋯** for everything else.
 
-- **Ask all your transcriptions at once**, with the recording and the minute in the answer.
-- **Videos with subtitles in the picture**, ready for Reels and Shorts.
-- **Copy to your notes**: every transcription as a Markdown note in your Obsidian vault or OneDrive folder.
-- **Summary language** of your choice, and **a more precise translation** model, optional.
+## What was new in 0.26.0
+
+- **Share** the text, the summary or the files: WhatsApp, Telegram, email, Outlook, Teams.
+- **Copy for ChatGPT or another assistant**, with a ready-made request.
+- **No surprise downloads**: Homeword asks before downloading the summary model.
+- **Text and subtitles by default**, and a clearer **Save to** in Settings.
 
 ---
 
@@ -42,15 +46,15 @@ It runs on Windows, with no account and no subscription. Your files are never up
 - **Make a video with the subtitles in the picture**, ready for social networks: classic, large in the middle, or on a dark band.
 - **Copy every transcription to your notes** (an Obsidian vault, a OneDrive folder…) as Markdown, kept up to date.
 - **Get the text** (`.txt`) in paragraphs, with the time at the start of each paragraph if you want it, a **Word document** (`.docx`), a **PDF** or **Markdown**.
-- **Correct the result**: fix words, change who is speaking, join or split phrases and listen to each one; saving updates every file.
+- **Correct the result** right on the page: double-click a phrase to fix it or change who is speaking, find and replace a word everywhere, listen from any minute. The table with every phrase (join, split, listen to each one) is under **⋯**. Saving updates every file.
 - **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file.
-- **Translate** the result into one or more languages (42 available), also on your PC; even later, from the results screen. A more precise translation model is available in Settings.
+- **Translate** the result into one or more languages (42 available), also on your PC; even later, from the transcription's page. A more precise translation model is available in Settings.
 - **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy summary** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too. The first time, Homeword asks before downloading the summary model (about 3 GB).
 - **Share** the text, the summary or the files: WhatsApp, Telegram, email, or Windows' Share window for Outlook, Teams and Nearby sharing. Or copy the transcript for ChatGPT or another assistant, with a ready-made request.
 - **Ask questions** about a recording, or about all of them at once, and get short answers with the recording and the minute where it was said, on your PC.
-- **Search** every transcription you made for a word or a name.
+- **Search** every transcription you made for a word or a name, from the library.
 - **Watch a folder**: drop audio or video files in it and they are transcribed by themselves.
-- **Pick up where you left off**: the start screen lists your **Recent** transcriptions. **Open** brings back their results, even after closing the app, to rename people, make the summary or translate again.
+- **Find every transcription again** in the library on the left, grouped by day: open one to read it, listen to it, rename people, make the summary or translate again, even after closing the app.
 - **Help the recognition** of names and special terms by typing them in "Words to recognise".
 - **Never lose your work**: during long transcriptions the PC doesn't go to sleep and the part already done is saved every minute. If the job is interrupted, next time it picks up where it left off.
 
@@ -90,14 +94,14 @@ If you have a suitable NVIDIA card, Homeword notices and uses it on its own: the
 
 ## How to use it
 
-1. **Drag** one or more files into the window (or click **Choose files**).
-2. Choose **what you need**: subtitles, text or both (both is already selected the first time).
-3. If you like, pick languages under **Also translate to**.
-4. Click **Transcribe**. You'll see the progress, the time left and the last sentence understood.
-5. When it's done, your files are in the folder you chose, with the **Open**, **Copy text**, **Share** and **Show in folder** buttons.
-6. Later, find the job again under **Recent** on the start screen.
+1. **Drag** one or more files anywhere onto the window (or click **New transcription**, then **Choose files**).
+2. Choose **what you need**: text, subtitles or both.
+3. If you like, click **Change** to pick the quality, the spoken language or the languages to translate into.
+4. Click **Transcribe**. You'll see the progress, the time left and the text as it arrives; meanwhile you can open your other transcriptions.
+5. When it's done, the transcription opens on the page: read it, listen to it, correct it. **Copy**, **Share** and **Export** (Word, text, subtitles…) are at the top, and your files are also in the folder you chose.
+6. Later, find it again in the library on the left.
 
-**Which model should I pick?** The model is the "brain" that listens to the audio: bigger ones are more accurate but slower. The app shows you the one **recommended for your PC**. In short:
+**Which quality should I pick?** Under **Change**, **Quality** decides how carefully Homeword listens: **Balanced** suits most recordings, **Best** is for difficult audio and takes longer, **Fast** is for quick tries. Homeword picks the model behind each level for your PC (larger ones on a suitable NVIDIA card). If you prefer to choose the model yourself, the six models are under **Advanced**:
 
 | Model | Download | When to use it |
 |---|---|---|
@@ -107,13 +111,13 @@ If you have a suitable NVIDIA card, Homeword notices and uses it on its own: the
 | Turbo | 1.6 GB | as accurate as Medium and faster: great for meetings |
 | Large | 3.1 GB | the highest accuracy, NVIDIA card only |
 
-Each model is downloaded only once, the first time you use it. The same goes for the translator (about 500 MB) and summaries and answers (about 3 GB; the optional, more accurate summary model is about 8 GB). Speaker recognition is already included in the installer. In **Settings → Space used by models** you can see how much each one takes and delete the ones you don't use.
+Each model is downloaded only once, the first time you use it. The same goes for the translator (about 500 MB) and summaries and answers (about 3 GB; the optional, more accurate summary model is about 8 GB). Speaker recognition is already included in the installer. In **Settings → Space and speed** you can see how much each one takes and delete the ones you don't use.
 
 ---
 
 ## Recording
 
-Click **Record** on the start screen, choose your voice (microphone), the PC's audio (calls, videos) or both, and start. The recording is saved as it goes; **Stop and transcribe** turns it into text right away. When you record both, the transcript calls you **You** (or by your name, if you type it on the recording screen) and tells the other people apart. Tick **Make a summary at the end too** to get the summary right after the transcript. While you record, the **live text** shows what is being said a few seconds later (on PCs without a suitable NVIDIA card it needs a processor with at least 6 threads).
+Click **Record** in the library on the left, choose your voice (microphone), the PC's audio (calls, videos) or both, and start. The recording is saved as it goes; **Stop and transcribe** turns it into text right away. When you record both, the transcript calls you **You** (or by your name, if you type it on the recording screen) and tells the other people apart. Tick **Make a summary at the end too** to get the summary right after the transcript. While you record, the **live text** shows what is being said a few seconds later (on PCs without a suitable NVIDIA card it needs a processor with at least 6 threads).
 
 Please tell people when you record them: the recording screen has a ready sentence you can say or paste in the call's chat (**Copy the notice**). Use headphones: with speakers the microphone picks up the others a second time.
 
@@ -154,7 +158,7 @@ Homeword is not aimed at children and collects no data from anyone.
 
 **Removing your data**
 
-Your transcripts are ordinary files: delete them as you like. The uninstaller offers to remove your settings and the downloaded models; **Settings → Space used by models** removes models at any time. Uninstalling the Microsoft Store version doesn't remove the `.homeword` folder in your user profile: delete it by hand if you want.
+Your transcripts are ordinary files: delete them as you like. The uninstaller offers to remove your settings and the downloaded models; **Settings → Space and speed** removes models at any time. Uninstalling the Microsoft Store version doesn't remove the `.homeword` folder in your user profile: delete it by hand if you want.
 
 **Contact**
 
@@ -189,15 +193,15 @@ Automatic updates do this check on their own.
 
 ## Frequently asked questions
 
-**It's slow.** Pick a smaller model, or the one recommended for your PC. With a suitable NVIDIA card, transcription is much faster.
+**It's slow.** Choose **Fast** under **Change**, or the quality recommended for your PC. With a suitable NVIDIA card, transcription is much faster.
 
 **Speaker recognition got it wrong.** It works well when voices are different and people speak one at a time; with very similar voices, background noise or people talking over each other it can get confused. With a single voice it writes no names.
 
-**I closed the app halfway through a long file.** Open it again and transcribe the same file with the same model: it picks up where it left off. The part already done is saved anyway as `<name>_partial`.
+**I closed the app halfway through a long file.** Open it again and transcribe the same file with the same quality: it picks up where it left off. The part already done is saved anyway as `<name>_partial`.
 
 **How good are the summaries?** They are made by a small AI model on your PC: good at the main points, but they can get a detail wrong. Check important details in the transcript; the summary file reminds you.
 
-**Where are my files?** Next to the original files, or in the folder you chose under "Save to". From the final screen, **Show in folder** opens it.
+**Where are my files?** Next to the original files, or in the folder you chose under "Save to". On a transcription's page, **Export → Show in folder** opens it.
 
 ---
 
