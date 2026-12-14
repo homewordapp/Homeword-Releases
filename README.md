@@ -16,7 +16,18 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.27.0
+## What's new in 0.27.1
+
+Fixes for the new look of 0.27:
+
+- The icons next to **New transcription**, **Record** and **Settings** showed as empty boxes: they are back.
+- In the transcription options, the selected choice (such as **Next to the original files**) no longer loses its first and last letters.
+- In the **Summary** tab, the suggested kind of summary is marked on a line of its own instead of being cut off.
+- **Dropdown menus** show their arrow again, so they no longer look like text fields.
+- **Settings**: nothing is cut off any more, in English or when the window is made small.
+- Recordings shorter than a minute show their length in seconds in the library.
+
+## What was new in 0.27.0
 
 A new look for the whole app, made to be simpler.
 
@@ -28,13 +39,6 @@ A new look for the whole app, made to be simpler.
 - **Keep working while it transcribes**: watch the text arrive, or open other transcriptions; files added meanwhile wait their turn.
 - **Drop files anywhere** on the window, and **Settings in five sections**.
 - **Fewer buttons**: Copy, Share, Export, and **⋯** for everything else.
-
-## What was new in 0.26.0
-
-- **Share** the text, the summary or the files: WhatsApp, Telegram, email, Outlook, Teams.
-- **Copy for ChatGPT or another assistant**, with a ready-made request.
-- **No surprise downloads**: Homeword asks before downloading the summary model.
-- **Text and subtitles by default**, and a clearer **Save to** in Settings.
 
 ---
 
