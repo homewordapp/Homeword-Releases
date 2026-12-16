@@ -16,7 +16,14 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.28.0
+## What's new in 0.29.0
+
+Much quicker on PCs without an NVIDIA graphics card.
+
+- **Quicker Balanced quality**: on PCs that transcribe on the processor (no NVIDIA graphics card, or one Homeword can't use), **Balanced** now uses NVIDIA's **Parakeet** model for English, Italian and 23 other European languages: about **3 to 7 times faster** than before and about as accurate as **Best**. For other languages Balanced works as before, and Homeword tells you when a file takes longer. The first time it downloads 672 MB. If you had chosen Balanced, there's nothing to do. With Balanced, *Words to recognise* help less: for hard names choose **Best**.
+- **How many people are speaking?** Under **Change**, leave it on **Automatic**, or set the number when you know it and the names come out wrong (one voice split in two, or two voices merged). It applies to that job only; with **1** the search for voices is skipped, so it finishes sooner.
+
+## What was new in 0.28.0
 
 Easier to correct, clearer when something goes wrong.
 
@@ -26,17 +33,6 @@ Easier to correct, clearer when something goes wrong.
 - **Errors that say what to do**: a file open in another program, a full disk, a folder Homeword can't write to, a path that is too long. Before downloading a model, Homeword checks there is room on the disk; a short network drop is retried by itself.
 - **Steadier**: Stop ends a video's audio extraction at once, a huge folder no longer freezes the window, transcriptions on a USB stick or network drive aren't forgotten while it's away, and settings are saved safely.
 - **Polish everywhere**: blue check boxes, the same arrow on every menu, languages named in your language, one way to write lengths, and a clearer narrow window.
-
-## What was new in 0.27.1
-
-Fixes for the new look of 0.27:
-
-- The icons next to **New transcription**, **Record** and **Settings** showed as empty boxes: they are back.
-- In the transcription options, the selected choice (such as **Next to the original files**) no longer loses its first and last letters.
-- In the **Summary** tab, the suggested kind of summary is marked on a line of its own instead of being cut off.
-- **Dropdown menus** show their arrow again, so they no longer look like text fields.
-- **Settings**: nothing is cut off any more, in English or when the window is made small.
-- Recordings shorter than a minute show their length in seconds in the library.
 
 ---
 
@@ -103,7 +99,7 @@ If you have a suitable NVIDIA card, Homeword notices and uses it on its own: the
 5. When it's done, the transcription opens on the page: read it, listen to it, correct it. **Copy**, **Share** and **Export** (Word, text, subtitles…) are at the top, and your files are also in the folder you chose.
 6. Later, find it again in the library on the left.
 
-**Which quality should I pick?** Under **Change**, **Quality** decides how carefully Homeword listens: **Balanced** suits most recordings, **Best** is for difficult audio and takes longer, **Fast** is for quick tries. Homeword picks the model behind each level for your PC (larger ones on a suitable NVIDIA card). If you prefer to choose the model yourself, the six models are under **Advanced**:
+**Which quality should I pick?** Under **Change**, **Quality** decides how carefully Homeword listens: **Balanced** suits most recordings, **Best** is for difficult audio and takes longer, **Fast** is for quick tries in any language. Homeword picks the model behind each level for your PC: on the processor Balanced is Parakeet, very quick in European languages; on a suitable NVIDIA card the larger Whisper models. If you prefer to choose the model yourself, the seven models are under **Advanced**:
 
 | Model | Download | When to use it |
 |---|---|---|
@@ -112,6 +108,7 @@ If you have a suitable NVIDIA card, Homeword notices and uses it on its own: the
 | Medium | 1.5 GB | more accuracy, PCs with 8 GB of memory |
 | Turbo | 1.6 GB | as accurate as Medium and faster: great for meetings |
 | Large | 3.1 GB | the highest accuracy, NVIDIA card only |
+| Parakeet | 672 MB | very quick and accurate on the processor, in English, Italian and 23 other European languages (for the others it uses Small) |
 
 Each model is downloaded only once, the first time you use it. The same goes for the translator (about 500 MB) and summaries and answers (about 3 GB; the optional, more accurate summary model is about 8 GB). Speaker recognition is already included in the installer. In **Settings → Space and speed** you can see how much each one takes and delete the ones you don't use.
 
@@ -195,9 +192,9 @@ Automatic updates do this check on their own.
 
 ## Frequently asked questions
 
-**It's slow.** Choose **Fast** under **Change**, or the quality recommended for your PC. With a suitable NVIDIA card, transcription is much faster.
+**It's slow.** On a PC without an NVIDIA card choose **Balanced** under **Change**: in European languages it is the quickest. In other languages choose **Fast**. With a suitable NVIDIA card, transcription is much faster.
 
-**Speaker recognition got it wrong.** It works well when voices are different and people speak one at a time; with very similar voices, background noise or people talking over each other it can get confused. With a single voice it writes no names.
+**Speaker recognition got it wrong.** It works well when voices are different and people speak one at a time; with very similar voices, background noise or people talking over each other it can get confused. If you know how many people are speaking, set it under **Change → How many people are speaking?** and transcribe again. With a single voice it writes no names.
 
 **I closed the app halfway through a long file.** Open it again and transcribe the same file with the same quality: it picks up where it left off. The part already done is saved anyway as `<name>_partial`.
 
@@ -209,6 +206,6 @@ Automatic updates do this check on their own.
 
 ## Built with
 
-Homeword is built on open-source components, including: [faster-whisper](https://github.com/SYSTRAN/faster-whisper) and the [Whisper](https://github.com/openai/whisper) models (MIT) for transcription, [M2M100](https://huggingface.co/facebook/m2m100_418M) (MIT) for translation, [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0) with the pyannote (MIT) and 3D-Speaker (Apache-2.0) models for speaker recognition, [Llama 3.2](https://www.llama.com/llama3_2/license/) 3B Instruct (Llama 3.2 Community License) for summaries and answers, and optionally [Llama 3.1](https://www.llama.com/llama3_1/license/) 8B Instruct (Llama 3.1 Community License), [FFmpeg](https://ffmpeg.org) (GPL) to read video files, and [Qt for Python](https://www.qt.io/qt-for-python) (LGPL) for the interface.
+Homeword is built on open-source components, including: [faster-whisper](https://github.com/SYSTRAN/faster-whisper) and the [Whisper](https://github.com/openai/whisper) models (MIT) and NVIDIA's [Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) model (CC BY 4.0, converted to ONNX by the sherpa-onnx project) for transcription, [M2M100](https://huggingface.co/facebook/m2m100_418M) (MIT) for translation, [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0) with the pyannote (MIT) and 3D-Speaker (Apache-2.0) models for speaker recognition, [Llama 3.2](https://www.llama.com/llama3_2/license/) 3B Instruct (Llama 3.2 Community License) for summaries and answers, and optionally [Llama 3.1](https://www.llama.com/llama3_1/license/) 8B Instruct (Llama 3.1 Community License), [FFmpeg](https://ffmpeg.org) (GPL) to read video files, and [Qt for Python](https://www.qt.io/qt-for-python) (LGPL) for the interface.
 
 **Built with Llama.** Llama 3.2 is licensed under the Llama 3.2 Community License, and Llama 3.1 under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
