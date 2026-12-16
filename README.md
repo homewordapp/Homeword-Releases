@@ -16,7 +16,18 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.27.1
+## What's new in 0.28.0
+
+Easier to correct, clearer when something goes wrong.
+
+- **Listen slower while you correct**: the audio bar has a speed menu, from 0.5× to 1.5×, and the voice keeps its pitch. On the transcript page **Ctrl+Space** plays or pauses, **Alt+←** and **Alt+→** go 5 seconds back or forward.
+- **Teach it a name once**: after **Replace all** fixes a misheard name, one click on **Remember** adds it to *Words to recognise*, so the next transcriptions spell it right.
+- **Contact us** from **Settings → Help and information**: write to us in one click, or leave a review on the Microsoft Store.
+- **Errors that say what to do**: a file open in another program, a full disk, a folder Homeword can't write to, a path that is too long. Before downloading a model, Homeword checks there is room on the disk; a short network drop is retried by itself.
+- **Steadier**: Stop ends a video's audio extraction at once, a huge folder no longer freezes the window, transcriptions on a USB stick or network drive aren't forgotten while it's away, and settings are saved safely.
+- **Polish everywhere**: blue check boxes, the same arrow on every menu, languages named in your language, one way to write lengths, and a clearer narrow window.
+
+## What was new in 0.27.1
 
 Fixes for the new look of 0.27:
 
@@ -26,19 +37,6 @@ Fixes for the new look of 0.27:
 - **Dropdown menus** show their arrow again, so they no longer look like text fields.
 - **Settings**: nothing is cut off any more, in English or when the window is made small.
 - Recordings shorter than a minute show their length in seconds in the library.
-
-## What was new in 0.27.0
-
-A new look for the whole app, made to be simpler.
-
-- **Your transcription on the page**: the whole text, with who says what in colour and the minute. Click a minute and the recording plays from there; a bar at the bottom plays, pauses and moves through it.
-- **Correct as you read**: double-click a phrase to fix it or change who says it. **Find** (Ctrl+F) and **Replace all** change a word in every file, with Undo.
-- **Summary and Questions are tabs** of the same page: the summary is written while you keep reading and listening, and questions offer ready-made ones to tap.
-- **A library on the left**: all your transcriptions by day, with search, **New transcription** and **Record**. On a small window it folds into a row of icons.
-- **One question to start**: text, subtitles or both. Everything else is under **Change**, with **Fast**, **Balanced** and **Best** quality instead of six model names.
-- **Keep working while it transcribes**: watch the text arrive, or open other transcriptions; files added meanwhile wait their turn.
-- **Drop files anywhere** on the window, and **Settings in five sections**.
-- **Fewer buttons**: Copy, Share, Export, and **⋯** for everything else.
 
 ---
 
@@ -50,7 +48,7 @@ A new look for the whole app, made to be simpler.
 - **Make a video with the subtitles in the picture**, ready for social networks: classic, large in the middle, or on a dark band.
 - **Copy every transcription to your notes** (an Obsidian vault, a OneDrive folder…) as Markdown, kept up to date.
 - **Get the text** (`.txt`) in paragraphs, with the time at the start of each paragraph if you want it, a **Word document** (`.docx`), a **PDF** or **Markdown**.
-- **Correct the result** right on the page: double-click a phrase to fix it or change who is speaking, find and replace a word everywhere, listen from any minute. The table with every phrase (join, split, listen to each one) is under **⋯**. Saving updates every file.
+- **Correct the result** right on the page: double-click a phrase to fix it or change who is speaking, find and replace a word everywhere, listen from any minute, slower if you need (0.5× to 1.5×). The table with every phrase (join, split, listen to each one) is under **⋯**. Saving updates every file.
 - **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file.
 - **Translate** the result into one or more languages (42 available), also on your PC; even later, from the transcription's page. A more precise translation model is available in Settings.
 - **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy summary** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too. The first time, Homeword asks before downloading the summary model (about 3 GB).
