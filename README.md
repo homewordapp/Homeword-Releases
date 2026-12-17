@@ -16,23 +16,24 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.29.0
+## What's new in 0.30.0
+
+Easier to get the file you need, and fewer surprises.
+
+- **Also save as**: under **Export**, make a Word document, a PDF, a Markdown note or subtitles of a transcription you already have, without transcribing it again.
+- **Copy on every tab**: **Copy** stays in the same place and copies what you're looking at: the transcript, the summary or the questions and answers.
+- **Search takes you there**: **Open** in the search results shows the transcription with the words you searched already highlighted.
+- **No more accidental stops**: closing the window while Homeword is working now asks first.
+- **Quicker and lighter**: with the Balanced quality, lectures and webinars that start with silence or music are recognised properly; long recordings use less memory; the progress bar and the time left are more honest while Homeword looks for who speaks.
+- **Fixes**: *Words to recognise* no longer turns real names into other ones on your list, the text during a transcription no longer jumps back to the top, and the **⋯** menu works right after a transcription.
+- In the Microsoft Store version, after a few transcriptions that went well, Homeword may invite you to leave a review, at most twice.
+
+## What was new in 0.29.0
 
 Much quicker on PCs without an NVIDIA graphics card.
 
 - **Quicker Balanced quality**: on PCs that transcribe on the processor (no NVIDIA graphics card, or one Homeword can't use), **Balanced** now uses NVIDIA's **Parakeet** model for English, Italian and 23 other European languages: about **3 to 7 times faster** than before and about as accurate as **Best**. For other languages Balanced works as before, and Homeword tells you when a file takes longer. The first time it downloads 672 MB. If you had chosen Balanced, there's nothing to do. With Balanced, *Words to recognise* help less: for hard names choose **Best**.
 - **How many people are speaking?** Under **Change**, leave it on **Automatic**, or set the number when you know it and the names come out wrong (one voice split in two, or two voices merged). It applies to that job only; with **1** the search for voices is skipped, so it finishes sooner.
-
-## What was new in 0.28.0
-
-Easier to correct, clearer when something goes wrong.
-
-- **Listen slower while you correct**: the audio bar has a speed menu, from 0.5× to 1.5×, and the voice keeps its pitch. On the transcript page **Ctrl+Space** plays or pauses, **Alt+←** and **Alt+→** go 5 seconds back or forward.
-- **Teach it a name once**: after **Replace all** fixes a misheard name, one click on **Remember** adds it to *Words to recognise*, so the next transcriptions spell it right.
-- **Contact us** from **Settings → Help and information**: write to us in one click, or leave a review on the Microsoft Store.
-- **Errors that say what to do**: a file open in another program, a full disk, a folder Homeword can't write to, a path that is too long. Before downloading a model, Homeword checks there is room on the disk; a short network drop is retried by itself.
-- **Steadier**: Stop ends a video's audio extraction at once, a huge folder no longer freezes the window, transcriptions on a USB stick or network drive aren't forgotten while it's away, and settings are saved safely.
-- **Polish everywhere**: blue check boxes, the same arrow on every menu, languages named in your language, one way to write lengths, and a clearer narrow window.
 
 ---
 
@@ -43,7 +44,7 @@ Easier to correct, clearer when something goes wrong.
 - **Get subtitles** (`.srt`, plus `.vtt` from the settings), already split into readable, well-timed lines.
 - **Make a video with the subtitles in the picture**, ready for social networks: classic, large in the middle, or on a dark band.
 - **Copy every transcription to your notes** (an Obsidian vault, a OneDrive folder…) as Markdown, kept up to date.
-- **Get the text** (`.txt`) in paragraphs, with the time at the start of each paragraph if you want it, a **Word document** (`.docx`), a **PDF** or **Markdown**.
+- **Get the text** (`.txt`) in paragraphs, with the time at the start of each paragraph if you want it, a **Word document** (`.docx`), a **PDF** or **Markdown**, and turn a finished transcription into another of these later, from **Export**.
 - **Correct the result** right on the page: double-click a phrase to fix it or change who is speaking, find and replace a word everywhere, listen from any minute, slower if you need (0.5× to 1.5×). The table with every phrase (join, split, listen to each one) is under **⋯**. Saving updates every file.
 - **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file.
 - **Translate** the result into one or more languages (42 available), also on your PC; even later, from the transcription's page. A more precise translation model is available in Settings.
@@ -96,7 +97,7 @@ If you have a suitable NVIDIA card, Homeword notices and uses it on its own: the
 2. Choose **what you need**: text, subtitles or both.
 3. If you like, click **Change** to pick the quality, the spoken language or the languages to translate into.
 4. Click **Transcribe**. You'll see the progress, the time left and the text as it arrives; meanwhile you can open your other transcriptions.
-5. When it's done, the transcription opens on the page: read it, listen to it, correct it. **Copy**, **Share** and **Export** (Word, text, subtitles…) are at the top, and your files are also in the folder you chose.
+5. When it's done, the transcription opens on the page: read it, listen to it, correct it. **Copy**, **Share** and **Export** (open the files, or save them as Word, PDF, Markdown or subtitles) are at the top, and your files are also in the folder you chose.
 6. Later, find it again in the library on the left.
 
 **Which quality should I pick?** Under **Change**, **Quality** decides how carefully Homeword listens: **Balanced** suits most recordings, **Best** is for difficult audio and takes longer, **Fast** is for quick tries in any language. Homeword picks the model behind each level for your PC: on the processor Balanced is Parakeet, very quick in European languages; on a suitable NVIDIA card the larger Whisper models. If you prefer to choose the model yourself, the seven models are under **Advanced**:
