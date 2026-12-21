@@ -16,28 +16,24 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.31.0
+## What's new in 0.33.0
 
-Formal minutes for your meetings, and a first start without surprises.
+Easier on small screens, with large text and with the keyboard, and clearer when something goes wrong.
 
-- **Minutes**: a new kind of summary for meetings, with the date, the duration and the attendees written by Homeword itself, then the points discussed, the decisions, the action items with who has to do them, and the next meeting if it was mentioned.
-- **A clearer first download**: before you click, Homeword says how much the first transcription downloads; while it downloads, the count moves every second, the bar shows how far it is, and **Stop** answers at once. What came in stays on your PC: **Resume** goes on from there.
-- **Honest times**: the first summary since you opened Homeword says it takes a little longer (it loads the summary model), and **Ready in** is the time you actually waited.
-- **Better summaries**: people are called by the names in the transcript, and a conversation, lecture or key-points summary leaves out sections that would only say "None".
-- **Correct the phrase** plays the phrase at your listening speed, with its own speed button and **Ctrl+Space**; shortcuts are named in tooltips and menus.
-- **Fix**: making a summary or renaming someone no longer changes the transcription's time in the library.
+- **Follows Windows' text size** (Settings → Accessibility → Text size), up to 150%: if you enlarged the text in Windows, it is larger in Homeword too, transcript included.
+- **Small laptop screens**: the window fits above the taskbar (on a small screen it opens maximised), pages scroll instead of hiding their buttons, and windows such as Settings are never taller than the screen.
+- **Keyboard only**: press Tab and every button, list and tab shows clearly where you are; screen readers say what each drop-down in Settings is for.
+- **Clearer messages**: "the file can't be found any more", "this video has no audio" or "no one can be heard speaking", instead of a generic error or an empty transcript. A folder where Homeword can't save is reported before transcribing, not after.
+- **Opens faster**: the window appears first and the transcription engine loads right after.
 
-## What was new in 0.30.0
+## What was new in 0.32.0
 
-Easier to get the file you need, and fewer surprises.
+More accurate summaries when your PC can take them.
 
-- **Also save as**: under **Export**, make a Word document, a PDF, a Markdown note or subtitles of a transcription you already have, without transcribing it again.
-- **Copy on every tab**: **Copy** stays in the same place and copies what you're looking at: the transcript, the summary or the questions and answers.
-- **Search takes you there**: **Open** in the search results shows the transcription with the words you searched already highlighted.
-- **No more accidental stops**: closing the window while Homeword is working now asks first.
-- **Quicker and lighter**: with the Balanced quality, lectures and webinars that start with silence or music are recognised properly; long recordings use less memory; the progress bar and the time left are more honest while Homeword looks for who speaks.
-- **Fixes**: *Words to recognise* no longer turns real names into other ones on your list, the text during a transcription no longer jumps back to the top, and the **⋯** menu works right after a transcription.
-- In the Microsoft Store version, after a few transcriptions that went well, Homeword may invite you to leave a review, at most twice.
+- **A more accurate summary, one click away**: on a PC with 16 GB of memory or more, a finished summary tells you about the more accurate summary model, with its size and about how long it takes for that recording. **Make it again, more accurately** asks first, then makes the same summary again with it; **No thanks** hides the suggestion for good (you can still choose it in Settings).
+- **Whole lectures**: a lecture's summary now covers the whole lecture, not only its first part.
+- **Minutes find the next meeting** even when it is only mentioned at the very end ("see you Tuesday at ten").
+- **One Copy**: the Summary tab uses the same **Copy** button at the top as the other tabs, and it waits while a summary is being made again.
 
 ## What you can do
 
@@ -50,7 +46,7 @@ Easier to get the file you need, and fewer surprises.
 - **Correct the result** right on the page: double-click a phrase to fix it or change who is speaking, find and replace a word everywhere, listen from any minute, slower if you need (0.5× to 1.5×). The table with every phrase (join, split, listen to each one) is under **⋯**. Saving updates every file.
 - **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file.
 - **Translate** the result into one or more languages (42 available), also on your PC; even later, from the transcription's page. A more precise translation model is available in Settings.
-- **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, formal **minutes** with date, attendees and action items, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy summary** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too. The first time, Homeword asks before downloading the summary model (about 3 GB).
+- **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, formal **minutes** with date, attendees and action items, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too. The first time, Homeword asks before downloading the summary model (about 3 GB); on PCs with 16 GB of memory or more it also suggests a more accurate one (about 7.5 GB).
 - **Share** the text, the summary or the files: WhatsApp, Telegram, email, or Windows' Share window for Outlook, Teams and Nearby sharing. Or copy the transcript for ChatGPT or another assistant, with a ready-made request.
 - **Ask questions** about a recording, or about all of them at once, and get short answers with the recording and the minute where it was said, on your PC.
 - **Search** every transcription you made for a word or a name, from the library.
@@ -202,6 +198,10 @@ Automatic updates do this check on their own.
 **I closed the app halfway through a long file.** Open it again and transcribe the same file with the same quality: it picks up where it left off. The part already done is saved anyway as `<name>_partial`.
 
 **How good are the summaries?** They are made by a small AI model on your PC: good at the main points, but they can get a detail wrong. Check important details in the transcript; the summary file reminds you.
+
+**The text is too small or too large.** Homeword follows Windows' text size: Settings → Accessibility → Text size.
+
+**The recording is noisy.** Background noise such as a fan or air conditioning costs little accuracy; other people talking loudly nearby costs more. A microphone close to whoever is speaking helps far more than any filter.
 
 **Where are my files?** Next to the original files, or in the folder you chose under "Save to". On a transcription's page, **Export → Show in folder** opens it.
 
