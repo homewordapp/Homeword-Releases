@@ -16,7 +16,17 @@ It runs on Windows, with no account and no subscription. Your files are never up
 
 ---
 
-## What's new in 0.33.0
+## What's new in 0.34.0
+
+Easier to fix who speaks, and long recordings that show how far they are.
+
+- **One person too many in "Who speaks"?** Sometimes Homeword hears one voice as two people. Type the right person's name in the extra one's field and click **Merge with …** (for example **Merge with Julia**): their phrases go to that person in the text and in the transcript's files. **Undo**, right after, puts them back. It works in transcriptions with three or more people.
+- **Long recordings show how far they are**: while Homeword works out who speaks, the progress says "part 3 of 24", and the time left counts down instead of jumping up at each new part.
+- **Times that research tools read**: in texts and documents with times, past the first hour the time has two-digit hours ("[01:02:03]"), so research tools such as QualCoder link each time to the recording.
+- **Fixed**: on long recordings the progress bar keeps moving while Homeword works out who speaks (before, it could stand still for more than a minute and looked stuck), and on a PC without an NVIDIA card that step uses up to about 1 GB less memory.
+- **Fixed**: at start, Homeword only finishes its own recordings left unfinished by a crash; other programs' raw audio files (.pcm) in the output folder are left as they are.
+
+## What was new in 0.33.0
 
 Easier on small screens, with large text and with the keyboard, and clearer when something goes wrong.
 
@@ -26,15 +36,6 @@ Easier on small screens, with large text and with the keyboard, and clearer when
 - **Clearer messages**: "the file can't be found any more", "this video has no audio" or "no one can be heard speaking", instead of a generic error or an empty transcript. A folder where Homeword can't save is reported before transcribing, not after.
 - **Opens faster**: the window appears first and the transcription engine loads right after.
 
-## What was new in 0.32.0
-
-More accurate summaries when your PC can take them.
-
-- **A more accurate summary, one click away**: on a PC with 16 GB of memory or more, a finished summary tells you about the more accurate summary model, with its size and about how long it takes for that recording. **Make it again, more accurately** asks first, then makes the same summary again with it; **No thanks** hides the suggestion for good (you can still choose it in Settings).
-- **Whole lectures**: a lecture's summary now covers the whole lecture, not only its first part.
-- **Minutes find the next meeting** even when it is only mentioned at the very end ("see you Tuesday at ten").
-- **One Copy**: the Summary tab uses the same **Copy** button at the top as the other tabs, and it waits while a summary is being made again.
-
 ## What you can do
 
 - **Transcribe** audio and video files, several at once or a whole folder.
@@ -42,9 +43,9 @@ More accurate summaries when your PC can take them.
 - **Get subtitles** (`.srt`, plus `.vtt` from the settings), already split into readable, well-timed lines.
 - **Make a video with the subtitles in the picture**, ready for social networks: classic, large in the middle, or on a dark band.
 - **Copy every transcription to your notes** (an Obsidian vault, a OneDrive folder…) as Markdown, kept up to date.
-- **Get the text** (`.txt`) in paragraphs, with the time at the start of each paragraph if you want it, a **Word document** (`.docx`), a **PDF** or **Markdown**, and turn a finished transcription into another of these later, from **Export**.
+- **Get the text** (`.txt`) in paragraphs, with the time at the start of each paragraph if you want it (research tools such as QualCoder link it to the recording), a **Word document** (`.docx`), a **PDF** or **Markdown**, and turn a finished transcription into another of these later, from **Export**.
 - **Correct the result** right on the page: double-click a phrase to fix it or change who is speaking, find and replace a word everywhere, listen from any minute, slower if you need (0.5× to 1.5×). The table with every phrase (join, split, listen to each one) is under **⋯**. Saving updates every file.
-- **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file.
+- **Know who is speaking**: in recordings with several voices the text marks "Speaker 1", "Speaker 2"… automatically. At the end you can type their real names ("Mark", "Julia") and the app puts them in every file. With three or more people, if one came out as two, type the right name in the extra one's field and click **Merge with …**.
 - **Translate** the result into one or more languages (42 available), also on your PC; even later, from the transcription's page. A more precise translation model is available in Settings.
 - **Get a summary**, on your PC, shaped for the recording: decisions and things to do for a meeting, questions and answers for an interview, key ideas for a lecture; or just the **key points**, formal **minutes** with date, attendees and action items, or a **recap email** ready to send. Add your own instructions if you like, and choose the language it's written in. **Copy** puts it on the clipboard, ready to paste into an email or a chat; translations include the summary too. The first time, Homeword asks before downloading the summary model (about 3 GB); on PCs with 16 GB of memory or more it also suggests a more accurate one (about 7.5 GB).
 - **Share** the text, the summary or the files: WhatsApp, Telegram, email, or Windows' Share window for Outlook, Teams and Nearby sharing. Or copy the transcript for ChatGPT or another assistant, with a ready-made request.
@@ -193,7 +194,7 @@ Automatic updates do this check on their own.
 
 **It's slow.** On a PC without an NVIDIA card choose **Balanced** under **Change**: in European languages it is the quickest. In other languages choose **Fast**. With a suitable NVIDIA card, transcription is much faster.
 
-**Speaker recognition got it wrong.** It works well when voices are different and people speak one at a time; with very similar voices, background noise or people talking over each other it can get confused. If you know how many people are speaking, set it under **Change → How many people are speaking?** and transcribe again. With a single voice it writes no names.
+**Speaker recognition got it wrong.** It works well when voices are different and people speak one at a time; with very similar voices, background noise or people talking over each other it can get confused. If one person came out as two, type the right person's name in the extra one's field under **Who speaks** and click **Merge with …** (with three or more people; **Undo**, right after, puts it back). If you know how many people are speaking, set it under **Change → How many people are speaking?** and transcribe again. With a single voice it writes no names.
 
 **I closed the app halfway through a long file.** Open it again and transcribe the same file with the same quality: it picks up where it left off. The part already done is saved anyway as `<name>_partial`.
 
